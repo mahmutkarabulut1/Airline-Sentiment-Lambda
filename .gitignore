@@ -1,0 +1,27 @@
+# --- Big Data & Runtime Files ---
+hdfs-data/
+metastore_db/
+*.log
+*.out
+
+# --- Datasets (Too large for GitHub) ---
+data/*.csv
+data/*.json
+data/*.avro
+data/*.parquet
+Tweets.csv
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+venv/
+.env
+
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
+# --- IDEs ---
+.vscode/
+.idea/
